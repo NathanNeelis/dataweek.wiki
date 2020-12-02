@@ -39,7 +39,7 @@ Het Amsterdamse Bos is volgens Strava een erg populaire locatie voor wandelaars,
 
 ![Locatie](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F27388022-145f-4f98-9327-f226eec3e2f5%2Fkaart2.jpg?table=block&id=991028bd-ec70-4c07-8d4c-cf4f77acfdeb&width=1680&userId=4e74fb72-df84-4d65-bc49-463be6453161&cache=v2)
 
-### Onze data
+## Onze data
 | Wie  | 11.00 - 12.00 | 12.00 - 13.00  | Totaal |
 | ------------- | ------------- | ------------- | ------------- |
 | Wandelaar  | 104 | 110  | **214** |
@@ -54,6 +54,23 @@ Het Amsterdamse Bos is volgens Strava een erg populaire locatie voor wandelaars,
 | Hardloper ?? (geen antwoord)  | 0 | 4  | **4** |
 | Fietser  | 15 | 27 | **42** |
 | **Totaal**  | **226** | **279**  | **505** |
-
+  
+![data vis](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F50165269-b6b2-4988-8194-fd9831b6b749%2FScreenshot_2020-12-02_at_15.39.52.png?table=block&id=91fed789-8f9a-429a-b491-78d4ff2d108b&width=1190&userId=&cache=v2)
 
 ![data](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fdb58aae0-d18c-4472-bc1e-6ccf9903b85f%2Fmeting.jpeg?table=block&id=6173c83d-08f1-42f0-b93e-d8ff4062df46&width=1540&userId=4e74fb72-df84-4d65-bc49-463be6453161&cache=v2)
+
+
+## Omgeving
+![omgeving1](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F727b3711-50ab-4916-8ced-b4e3b397c3f7%2FWhatsApp_Image_2020-12-02_at_14.22.29_(5).jpeg?table=block&id=9101da77-3a61-4e56-957c-3a3041b85ade&width=3200&userId=4e74fb72-df84-4d65-bc49-463be6453161&cache=v2)  
+
+![omgeving2](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F11279259-3d02-44a0-adf1-b1eca8990645%2FWhatsApp_Image_2020-12-02_at_14.22.29_(4).jpeg?table=block&id=19f7f08e-1fc3-4d83-a1ba-1f65cec4a202&width=3200&userId=4e74fb72-df84-4d65-bc49-463be6453161&cache=v2)  
+
+![omgeving3](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F949e5f34-76f3-4f33-a6f8-18f30a37f785%2FWhatsApp_Image_2020-12-02_at_14.22.29_(3).jpeg?table=block&id=f2d019f7-d698-476a-90e6-bc9ff875a6bb&width=3200&userId=4e74fb72-df84-4d65-bc49-463be6453161&cache=v2)  
+
+![omgeving4](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F16b18624-a1a2-49e1-975a-fe5b1b3b088e%2FWhatsApp_Image_2020-12-02_at_14.22.29_(2).jpeg?table=block&id=0d73fba9-e266-4b2a-9cbd-40a1e5d34f53&width=3200&userId=4e74fb72-df84-4d65-bc49-463be6453161&cache=v2)  
+
+![omgeving5](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fa51629b9-9cd9-42e6-ab6b-6e995ff4278b%2FWhatsApp_Image_2020-12-02_at_14.22.29.jpeg?table=block&id=1ea041e9-699c-4e4a-af3f-6141e6926b92&width=3200&userId=4e74fb72-df84-4d65-bc49-463be6453161&cache=v2)  
+
+![omgeving6](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fca623702-1708-494b-a851-39f5f775c256%2FWhatsApp_Image_2020-12-02_at_14.22.29_(1).jpeg?table=block&id=38966b03-f4c4-4c28-8082-3047b308c01c&width=3200&userId=4e74fb72-df84-4d65-bc49-463be6453161&cache=v2)  
+
+
