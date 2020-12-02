@@ -42,15 +42,18 @@ Het Amsterdamse Bos is volgens Strava een erg populaire locatie voor wandelaars,
 ### Onze data
 | Wie  | 11.00 - 12.00 | 12.00 - 13.00  | Totaal |
 | ------------- | ------------- | ------------- | ------------- |
-| Wandelaar  | 104 | 110  | 214 |
-| Hardloper  | 104 | 110  | 214 |
-| Wandelaar met hond | 104 | 110  | 214 |
-| Groepje van 2  | 104 | 110  | 214 |
-| Groepje van 3  | 104 | 110  | 214 |
-| Groepje van 4  | 104 | 110  | 214 |
-| Groepje van >5  | 104 | 110  | 214 |
-| Fietser  | 104 | 110  | 214 |
-| Fietser  | 104 | 110  | 214 |
+| Wandelaar  | 104 | 110  | **214** |
+| Hardloper  | 26| 35 | **61** |
+| Wandelaar met hond | 25 | 30  | **55** |
+| Groepje van 2  | 21 | 31  | **52** |
+| Groepje van 3  | 3 | 6  | **9** |
+| Groepje van 4  | 2 | 1  | **3** |
+| Groepje van >5  | 4 | 4  | **8** |
+| Hardloper begonnen tijdens Corona  | 11 | 12  | **23** |
+| Hardloper pre Corona  | 15 | 19  | **34** |
+| Hardloper ?? (geen antwoord)  | 0 | 4  | **4** |
+| Fietser  | 15 | 27 | **42** |
+| **Totaal**  | **226** | **279**  | **505** |
 
 
 ![data](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fdb58aae0-d18c-4472-bc1e-6ccf9903b85f%2Fmeting.jpeg?table=block&id=6173c83d-08f1-42f0-b93e-d8ff4062df46&width=1540&userId=4e74fb72-df84-4d65-bc49-463be6453161&cache=v2)
