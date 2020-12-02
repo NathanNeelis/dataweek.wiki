@@ -28,7 +28,7 @@ Mensen die meer willen bewegen en mensen die al veel in de natuur wandelen / har
 * Hoeveel hardlopers
 * Hoeveel honden
 * Hoeveel fietsers
-* Groepsgrootte
+* Groepsgrootte  
 _Deze data wordt op strategische locatie in het Amsterdamse Bos verzameld_
 
 
