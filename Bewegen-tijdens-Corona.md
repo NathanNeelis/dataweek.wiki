@@ -3,10 +3,9 @@ We zitten allemaal veel binnen tijdens deze Corona pandemie. Maar bewegen we eig
 De sportscholen zijn gesloten geweest, en het is nog maar de vraag of je daar nu wel wil komen.  
 Maar ondertussen is het wel weer december geworden, de maand van het lekkere eten en vele drankjes. 
 Hoe zit dat met jou? Hoeveel beweeg jij? en kom jij net als vele andere Nederlands ook kilo's aan?  
--- bron zoeken --  
+Uit [onderzoek van Hart van Nederland](https://www.hartvannederland.nl/nieuws/2020/helft-mensen-dikker-coronaquarantaine/) blijkt dat ongeveer de heflt van de mensen dikker is geworden. De voornaamste reden is meer snoepen, alcohol drinken en minder sporten. Er is echter ook een kleine groep dat juist is afgevallen tijdens de Corona crisis omdat ze juist meer zijn gaan sporten. 
   
-We horen het veel in het nieuws, Nederlanders zijn veel gaan wandelen gerudende deze crisis, maar hoe zit dat nu eigenlijk?  
--- bron zoeken --  
+We horen het veel in het nieuws, [Nederlanders zijn veel gaan wandelen[(https://www.rtlnieuws.nl/economie/life/artikel/5193767/wandelen-populair-stijging-wandelaars-corona-wandelroutes) gedurende deze crisis, maar hoe zit dat nu eigenlijk?    
 Ik en Justin zijn op onderzoek gegaan in het Amsterdamse Bos bij een kruising van meerdere hardlooproutes en wandelpaden. 
 Hoeveel mensen wandelen er nu? Hoeveel zijn er aan het hardlopen? En houden we ons een beetje aan de corona maatregelen?
 
@@ -22,6 +21,9 @@ Mensen die meer willen bewegen en mensen die al veel in de natuur wandelen / har
 [Hardloop routes Amsterdam](https://data.amsterdam.nl/datasets/IOWJ4z4vmfF8Hw/hardlooproutes/)  
 [Amsterdamse Bos feiten en cijfers](https://www.amsterdamsebos.nl/organisatie/feiten-cijfers/)  
 [Beweegrichtlijnen](https://www.sportenbewegenincijfers.nl/kernindicatoren/beweegrichtlijnen)  
+[Hart van Nederland - De helft van de mensen worden dikker](https://www.hartvannederland.nl/nieuws/2020/helft-mensen-dikker-coronaquarantaine/)  
+[RTL Nieuws - stijging wandelaars](https://www.rtlnieuws.nl/economie/life/artikel/5193767/wandelen-populair-stijging-wandelaars-corona-wandelroutes)
+
 
 ### Eigen data
 * Hoeveel wandelaars
