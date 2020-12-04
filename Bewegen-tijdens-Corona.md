@@ -67,6 +67,8 @@ Het Amsterdamse Bos is volgens Strava een erg populaire locatie voor wandelaars,
 
 ## Concept
 We willen in ons concept een verhaal vertellen. Allereerst willen we de lezers te pakken krijgen door te vragen of ze wel genoeg bewegen tijdens de Corona crisis. Vervolgens laten we de beweegrichtlijnen zien die we zo hebben vormgegeven dat ze makkelijk te lezen zijn. Hieruit kan je opmaken of je inderdaad echt genoeg beweegt. Aangezien veel mensen niet genoeg zullen bewegen hebben we een aantal mooie routes uitgelicht in het Amsterdamse Bos. En laten we de lezer zien dat hij niet de enige is die buiten komt. We hebben namelijk data verzameld over hoeveel wandelaars, hardlopers en fietsers we daar zijn tegen gekomen. Soms is de drempel te hoog om te beginnen met bewegen en/of hardlopen, om ons concept of te sluiten geven we inzicht dat maar liefst een xx% tijdens Corona is begonnen met hardlopen. Dus doe jij mee?
+  
+![Schermafbeelding 2020-12-04 om 09 37 41](https://user-images.githubusercontent.com/55492381/101141311-6b289680-3614-11eb-94f1-24b510278e3e.png)
 
 ## Schetsen
 ![IMG_2932](https://user-images.githubusercontent.com/55492381/101141088-1553ee80-3614-11eb-884c-920803d2bf04.JPG)
