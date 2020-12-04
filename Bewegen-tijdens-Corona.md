@@ -36,6 +36,9 @@ Mensen die meer willen bewegen en mensen die al veel in de natuur wandelen / har
 * Groepsgrootte  
 _Deze data wordt op strategische locatie in het Amsterdamse Bos verzameld_
 
+### Hardloop routes Amsterdam in Qgis
+![hardlooproutes-amsterdam3](https://user-images.githubusercontent.com/55492381/101150205-3c182200-3620-11eb-8756-431cabee23c7.png)
+
 
 ### Locatie
 Het Amsterdamse Bos is volgens Strava een erg populaire locatie voor wandelaars, hardlopers en fietsers. In de dataset van hardlooproutes in Amsterdam hebben we een punt gevonden waar veel hardlooproutes in het Amsterdamse Bos kruizen. Dit is een mooie locatie om het aantal wandelaars en hardlopers te meten.
@@ -43,6 +46,9 @@ Het Amsterdamse Bos is volgens Strava een erg populaire locatie voor wandelaars,
 ![Strava heatmap](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F376d4a03-6c65-4728-ad4f-f03892eae4e3%2Fkaart1.jpg?table=block&id=dbbc966c-bd26-47c6-b1f8-4ebd4a4e5091&width=1680&userId=4e74fb72-df84-4d65-bc49-463be6453161&cache=v2)
 
 ![Locatie](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F27388022-145f-4f98-9327-f226eec3e2f5%2Fkaart2.jpg?table=block&id=991028bd-ec70-4c07-8d4c-cf4f77acfdeb&width=1680&userId=4e74fb72-df84-4d65-bc49-463be6453161&cache=v2)
+
+onze locatie in Qgis  
+![Schermafbeelding 2020-12-04 om 11 05 22](https://user-images.githubusercontent.com/55492381/101150498-9dd88c00-3620-11eb-982d-bfcadbe43790.png)
 
 ## Onze data
 | Wie  | 11.00 - 12.00 | 12.00 - 13.00  | Totaal |
