@@ -65,6 +65,14 @@ Het Amsterdamse Bos is volgens Strava een erg populaire locatie voor wandelaars,
 ![data](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fdb58aae0-d18c-4472-bc1e-6ccf9903b85f%2Fmeting.jpeg?table=block&id=6173c83d-08f1-42f0-b93e-d8ff4062df46&width=1540&userId=4e74fb72-df84-4d65-bc49-463be6453161&cache=v2)
 
 
+## Concept
+We willen in ons concept een verhaal vertellen. Allereerst willen we de lezers te pakken krijgen door te vragen of ze wel genoeg bewegen tijdens de Corona crisis. Vervolgens laten we de beweegrichtlijnen zien die we zo hebben vormgegeven dat ze makkelijk te lezen zijn. Hieruit kan je opmaken of je inderdaad echt genoeg beweegt. Aangezien veel mensen niet genoeg zullen bewegen hebben we een aantal mooie routes uitgelicht in het Amsterdamse Bos. En laten we de lezer zien dat hij niet de enige is die buiten komt. We hebben namelijk data verzameld over hoeveel wandelaars, hardlopers en fietsers we daar zijn tegen gekomen. Soms is de drempel te hoog om te beginnen met bewegen en/of hardlopen, om ons concept of te sluiten geven we inzicht dat maar liefst een xx% tijdens Corona is begonnen met hardlopen. Dus doe jij mee?
+
+## Schetsen
+![IMG_2932](https://user-images.githubusercontent.com/55492381/101141088-1553ee80-3614-11eb-884c-920803d2bf04.JPG)
+![IMG_2933](https://user-images.githubusercontent.com/55492381/101141103-1b49cf80-3614-11eb-9535-cd4bf1745ecd.JPG)
+
+
 ## Omgeving
 ![omgeving1](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F727b3711-50ab-4916-8ced-b4e3b397c3f7%2FWhatsApp_Image_2020-12-02_at_14.22.29_(5).jpeg?table=block&id=9101da77-3a61-4e56-957c-3a3041b85ade&width=3200&userId=4e74fb72-df84-4d65-bc49-463be6453161&cache=v2)  
 
@@ -77,5 +85,6 @@ Het Amsterdamse Bos is volgens Strava een erg populaire locatie voor wandelaars,
 ![omgeving5](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fa51629b9-9cd9-42e6-ab6b-6e995ff4278b%2FWhatsApp_Image_2020-12-02_at_14.22.29.jpeg?table=block&id=1ea041e9-699c-4e4a-af3f-6141e6926b92&width=3200&userId=4e74fb72-df84-4d65-bc49-463be6453161&cache=v2)  
 
 ![omgeving6](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fca623702-1708-494b-a851-39f5f775c256%2FWhatsApp_Image_2020-12-02_at_14.22.29_(1).jpeg?table=block&id=38966b03-f4c4-4c28-8082-3047b308c01c&width=3200&userId=4e74fb72-df84-4d65-bc49-463be6453161&cache=v2)  
+
 
 
